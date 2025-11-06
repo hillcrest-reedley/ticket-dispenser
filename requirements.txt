@@ -1,0 +1,5 @@
+# ./pyenv/bin/pip install -r requirements.txt
+
+opencv-python
+qrcode[pil]
+qreader
